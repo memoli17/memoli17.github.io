@@ -12,48 +12,38 @@ h1{font-size:1.8em}h2{font-size:1.2em;margin-top:1.8em}a{color:#5b4bd6}
 </head>
 <body>
 <h1>Premium Office – Privacy Policy</h1>
-<p><b>Last updated:</b> 5 October 2026</p>
-<p>This policy explains how the Premium Office app (“the app”), published by mozitech studios (“we”), handles information. Short version: your documents stay on your device. We do not run our own servers and we do not ask you to create an account.</p>
+<p><b>Last updated:</b> 1 January 2027</p>
+<p>This policy explains how the Premium Office app (“the app”), published by mozitech studios (“we”), handles information. Your documents stay on your device by default, and no account is required.</p>
 
-<h2>1. Your documents and files</h2>
-<p>Documents, spreadsheets, presentations, PDFs, notes, drawings, scans and converted files are created, edited and stored only on your device. We never upload them and we cannot see them. Files leave your device only when you choose to share or save them somewhere yourself (for example with the system share sheet).</p>
+<h2>1. Your documents and encrypted Vault</h2>
+<p>Documents, spreadsheets, presentations, PDFs, notes, drawings, scans and converted files are created, edited and stored locally on your device. Files moved into the Private Vault are encrypted on-device with AES-256-GCM and stored inside app-private storage. Files leave your device only when you choose to share, export, back up, or invoke an optional cloud AI action.</p>
 
-<h2>2. Camera</h2>
-<p>The camera is used only by the document scanner when you start a scan. Pictures are processed on your device and are not sent to us.</p>
+<h2>2. Optional AI Assistant</h2>
+<p>When you explicitly tap an AI action (summarize, rewrite, formula helper, receipt/table extraction), the relevant text excerpt (up to 9,000 characters) or compressed image is sent over HTTPS through our stateless Cloudflare Worker proxy to the Google Gemini API solely to generate your requested response. We do not store your documents or prompts on our servers. You may optionally configure your own HTTPS AI API endpoint and key, stored securely on your device.</p>
 
-<h2>3. Storage access</h2>
-<p>The app asks for access to files so it can open, list, save and convert the documents you choose. This access is used only on your device.</p>
+<h2>3. Camera and Microphone</h2>
+<p>The camera is used only by the document scanner when you start a scan. The microphone is used only when you tap voice dictation to convert speech into text.</p>
 
-<h2>4. Advertising (Google AdMob)</h2>
-<p>The free version shows ads provided by Google AdMob. To show and measure ads, and to prevent fraud, Google may collect and process:</p>
-<ul>
-<li>the device advertising ID,</li>
-<li>approximate location derived from the IP address,</li>
-<li>device and app information (model, operating system, app version, language),</li>
-<li>ad interactions and diagnostic data (for example crashes of the ad SDK).</li>
-</ul>
-<p>Users in the European Economic Area, the UK and Switzerland are asked for consent through Google’s consent form before personalised ads are shown. You can change your choice at any time in the app under <b>Settings → Ads &amp; purchases → Ad privacy choices</b>. You can also reset or delete your advertising ID in your device settings.</p>
-<p>Learn more: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>4. Storage and bundled fonts</h2>
+<p>Storage access is used only to open, save, back up and convert the documents you select. Core PDF/UI fonts are bundled locally inside the app so documents render offline with full Unicode support.</p>
 
-<h2>5. Purchases (Google Play Billing and RevenueCat)</h2>
-<p>Premium is sold through Google Play (or the Apple App Store on iOS). Payments are handled by Google or Apple; we never see your card details. To check whether you have Premium and to restore purchases, the app uses RevenueCat, which receives an anonymous app user ID and your purchase history (product, date, status). See the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
+<h2>5. Advertising (Google AdMob)</h2>
+<p>The free version shows ads provided by Google AdMob. Free trials and paid Premium plans are 100% ad-free. To show and measure ads and prevent fraud, Google may collect the advertising ID, approximate IP-derived location, device/app metadata, and ad interaction diagnostics. EEA/UK/Switzerland users can manage consent under <b>Settings → Ads &amp; purchases → Ad privacy choices</b>.</p>
+<p>Learn more: <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-<h2>6. Ad-blocker check and app integrity</h2>
-<p>To keep the free version working, the app checks on your device whether advertising addresses are blocked (for example by a private DNS) and whether the installed copy is the original one. These checks run locally; no results are sent to us.</p>
+<h2>6. Purchases (Google Play Billing &amp; Apple StoreKit 2)</h2>
+<p>Premium is sold directly through Google Play Billing (Android) and Apple StoreKit 2 (iOS). We never see your payment card details. Only purchase status tokens are verified locally (or with the platform store) to unlock Premium and restore purchases.</p>
 
-<h2>7. Data we collect ourselves</h2>
-<p>None. We do not collect, sell or share personal data. Settings such as the tutorial status or the trial start date are stored only on your device.</p>
+<h2>7. Local diagnostics &amp; integrity checks</h2>
+<p>Basic app-integrity, anti-tamper, and ad-blocker checks run locally on your device. Optional anonymized conversion counters are stored strictly on-device.</p>
 
 <h2>8. Children</h2>
-<p>The app is not directed at children under 13 and we do not knowingly collect information from them. Ads are limited to general-audience content.</p>
+<p>The app is not directed at children under 13 and we do not knowingly collect information from them.</p>
 
 <h2>9. Data deletion</h2>
-<p>Because your files stay on your device, you can delete them in the app or by uninstalling it. To ask about data held by Google or RevenueCat in connection with the app, contact us at the address below and we will help.</p>
+<p>You can delete your files and backups at any time in the app or by uninstalling it. For privacy inquiries, email us below.</p>
 
-<h2>10. Changes</h2>
-<p>If this policy changes, the new version will be published on this page with a new date.</p>
-
-<h2>11. Contact</h2>
+<h2>10. Contact</h2>
 <p>mozitech studios, Ankara, Türkiye<br>E-mail: <a href="mailto:mehmedozipek1453@gmail.com">mehmedozipek1453@gmail.com</a></p>
 </body>
 </html>
